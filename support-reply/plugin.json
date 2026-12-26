@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "support-reply",
+  "version": "1.0.0+eea7bb636caf",
+  "description": "Drafts a reply to a customer email in the shop's voice: acknowledge, answer, give the next step, sign off. Also decides when a person should answer instead, and what the customer is sent while they do. Use for every reply you draft to a customer.",
+  "author": {
+    "name": "fed",
+    "url": "https://sigrix.io/u/fed?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+  },
+  "homepage": "https://sigrix.io/skill/support-reply?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+}

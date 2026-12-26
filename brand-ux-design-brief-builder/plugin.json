@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "brand-ux-design-brief-builder",
+  "version": "1.0.0+8767a1db09cd",
+  "description": "Turn a product idea, target audience, and project constraints into a clear, actionable brand and UX design brief. This skill guides discovery, defines positioning and visual direction, maps key user flows, and includes practical accessibility and consistency checks. It is designed for founders, product teams, and designers who need a structured starting point for design work.",
+  "author": {
+    "name": "fed",
+    "url": "https://sigrix.io/u/fed?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+  },
+  "homepage": "https://sigrix.io/skill/brand-ux-design-brief-builder?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+}

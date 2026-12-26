@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "spooky-one-shot",
+  "version": "1.0.0+3a1dba8db0d0",
+  "description": "Build a complete, ready-to-run horror one-shot for a tabletop RPG game master from a one-line premise: a hook, a place with scenes, a threat with a countdown, three clues to one secret, NPCs, several endings and an optional player handout. Dial the fear (cozy, spooky, dread), the system (neutral, D&D 5e, Call of Cthulhu) and the length (2 or 4 hours). Use when someone asks for a horror, spooky, haunted-house or Halloween adventure, session or one-shot for a tabletop game. Not for prose fiction.",
+  "author": {
+    "name": "fed",
+    "url": "https://sigrix.io/u/fed?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+  },
+  "homepage": "https://sigrix.io/skill/spooky-one-shot?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+}

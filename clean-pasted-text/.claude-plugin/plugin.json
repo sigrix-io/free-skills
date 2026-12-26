@@ -1,0 +1,10 @@
+{
+  "name": "clean-pasted-text",
+  "version": "1.0.0+d6aeff8b5d63",
+  "description": "Fix text that was pasted from a PDF, Word doc, webpage, email, or chat and arrived broken. Repairs smart quotes and curly apostrophes, removes non-breaking spaces and zero-width characters, fixes mid-word line breaks and hyphenation from PDF column wraps, normalizes bullets and dashes, collapses double spaces after periods, strips invisible Unicode trash, and rebuilds paragraph structure when newlines were lost or doubled. Use when the user says the text \"looks weird,\" \"won't format right,\" \"has",
+  "author": {
+    "name": "fed",
+    "url": "https://sigrix.io/u/fed?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+  },
+  "homepage": "https://sigrix.io/skill/clean-pasted-text?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+}

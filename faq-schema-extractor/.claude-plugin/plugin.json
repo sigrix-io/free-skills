@@ -1,0 +1,10 @@
+{
+  "name": "faq-schema-extractor",
+  "version": "1.0.0+433b26ba3644",
+  "description": "Turns finished drafts into structured Q&A — a visible FAQ section plus valid FAQPage JSON-LD — for content and SEO teams who want clear, parseable answers without bolting fake questions onto every page.",
+  "author": {
+    "name": "fed",
+    "url": "https://sigrix.io/u/fed?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+  },
+  "homepage": "https://sigrix.io/skill/faq-schema-extractor?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+}

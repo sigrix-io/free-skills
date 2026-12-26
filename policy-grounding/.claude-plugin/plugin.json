@@ -1,0 +1,10 @@
+{
+  "name": "policy-grounding",
+  "version": "1.0.0+dc5de1e03217",
+  "description": "Answers only from the shop's own documents (its policies, FAQ and product catalog), quotes the passage each claim relies on, and says plainly when the documents do not cover the question. Use whenever a reply depends on what the shop allows or on a fact about a product.",
+  "author": {
+    "name": "fed",
+    "url": "https://sigrix.io/u/fed?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+  },
+  "homepage": "https://sigrix.io/skill/policy-grounding?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+}

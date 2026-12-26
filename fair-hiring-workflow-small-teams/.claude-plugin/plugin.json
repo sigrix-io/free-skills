@@ -1,0 +1,10 @@
+{
+  "name": "fair-hiring-workflow-small-teams",
+  "version": "1.0.0+222225c87eef",
+  "description": "A practical, repeatable hiring workflow for founders and small teams without dedicated HR. Move from role scoping to a clear job description, structured interviews, consistent evidence-based scorecards, and a documented debrief. Includes prompts, templates, fairness checks, and guidance for keeping human judgment in control—without ranking candidates automatically or inferring protected traits.",
+  "author": {
+    "name": "fed",
+    "url": "https://sigrix.io/u/fed?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+  },
+  "homepage": "https://sigrix.io/skill/fair-hiring-workflow-small-teams?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+}

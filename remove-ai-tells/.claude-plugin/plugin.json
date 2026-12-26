@@ -1,0 +1,10 @@
+{
+  "name": "remove-ai-tells",
+  "version": "1.0.0+a8f67af34fed",
+  "description": "Strip the structural and lexical patterns that mark text as AI-written, while preserving the author's meaning and any stylistic choices that are genuinely theirs. Targets the real tells — hedge stacking (\"it's worth noting that,\" \"it's important to remember\"), the \"not just X, it's Y\" construction, tricolon abuse (three parallel phrases for everything), restating-the-intro conclusions, vague intensifiers (\"truly,\" \"deeply,\" \"profoundly\"), and overused vocabulary (\"delve,\" \"tapestry,\" \"navigate t",
+  "author": {
+    "name": "fed",
+    "url": "https://sigrix.io/u/fed?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+  },
+  "homepage": "https://sigrix.io/skill/remove-ai-tells?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+}

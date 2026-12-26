@@ -1,0 +1,10 @@
+{
+  "name": "convert-to-markdown",
+  "version": "1.0.0+053e75f72d8d",
+  "description": "Converts HTML, rich text, or pasted Word, Google Docs and Notion content into clean GitHub-Flavored Markdown. Keeps headings, lists, links, tables and code; strips styling, tracking parameters, ad widgets and tracking pixels. Use when someone pastes HTML or formatted text and asks for Markdown.",
+  "author": {
+    "name": "fed",
+    "url": "https://sigrix.io/u/fed?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+  },
+  "homepage": "https://sigrix.io/skill/convert-to-markdown?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+}

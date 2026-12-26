@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sigrix-mcp-setup-doctor",
+  "version": "1.0.0+9d5774ae6953",
+  "description": "Help Sigrix sellers configure the Sigrix MCP in VS Code, Cursor, Claude Code, or Claude Desktop, verify connectivity, and diagnose authentication and startup failures. Use when the server is missing, seller tools return 401, or setup behaves differently across clients; protect tokens and distinguish public connectivity from authenticated seller access.",
+  "author": {
+    "name": "fed",
+    "url": "https://sigrix.io/u/fed?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+  },
+  "homepage": "https://sigrix.io/skill/sigrix-mcp-setup-doctor?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+}

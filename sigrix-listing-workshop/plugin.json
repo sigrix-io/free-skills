@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sigrix-listing-workshop",
+  "version": "1.0.0+40c1fd5f7965",
+  "description": "Turn a rough idea, existing prompt, persona, or skill into a clear Sigrix listing. Use when planning, writing, refining, or validating marketplace listing content; preserve the author's intent, identify missing decisions, and avoid unsupported claims.",
+  "author": {
+    "name": "fed",
+    "url": "https://sigrix.io/u/fed?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+  },
+  "homepage": "https://sigrix.io/skill/sigrix-listing-workshop?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+}

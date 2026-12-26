@@ -1,0 +1,76 @@
+{
+  "name": "sigrix-free",
+  "owner": {
+    "name": "Sigrix",
+    "url": "https://sigrix.io?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+  },
+  "plugins": [
+    {
+      "name": "brand-ux-design-brief-builder",
+      "source": "./brand-ux-design-brief-builder",
+      "description": "Turn a product idea, target audience, and project constraints into a clear, actionable brand and UX design brief. This skill guides discovery, defines positioning and visual direction, maps key user flows, and includes practical accessibility and consistency checks. It is designed for founders, product teams, and designers who need a structured starting point for design work.",
+      "homepage": "https://sigrix.io/skill/brand-ux-design-brief-builder?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+    },
+    {
+      "name": "clean-pasted-text",
+      "source": "./clean-pasted-text",
+      "description": "Fix text that was pasted from a PDF, Word doc, webpage, email, or chat and arrived broken. Repairs smart quotes and curly apostrophes, removes non-breaking spaces and zero-width characters, fixes mid-word line breaks and hyphenation from PDF column wraps, normalizes bullets and dashes, collapses double spaces after periods, strips invisible Unicode trash, and rebuilds paragraph structure when newlines were lost or doubled. Use when the user says the text \"looks weird,\" \"won't format right,\" \"has",
+      "homepage": "https://sigrix.io/skill/clean-pasted-text?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+    },
+    {
+      "name": "convert-to-markdown",
+      "source": "./convert-to-markdown",
+      "description": "Converts HTML, rich text, or pasted Word, Google Docs and Notion content into clean GitHub-Flavored Markdown. Keeps headings, lists, links, tables and code; strips styling, tracking parameters, ad widgets and tracking pixels. Use when someone pastes HTML or formatted text and asks for Markdown.",
+      "homepage": "https://sigrix.io/skill/convert-to-markdown?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+    },
+    {
+      "name": "fair-hiring-workflow-small-teams",
+      "source": "./fair-hiring-workflow-small-teams",
+      "description": "A practical, repeatable hiring workflow for founders and small teams without dedicated HR. Move from role scoping to a clear job description, structured interviews, consistent evidence-based scorecards, and a documented debrief. Includes prompts, templates, fairness checks, and guidance for keeping human judgment in control—without ranking candidates automatically or inferring protected traits.",
+      "homepage": "https://sigrix.io/skill/fair-hiring-workflow-small-teams?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+    },
+    {
+      "name": "faq-schema-extractor",
+      "source": "./faq-schema-extractor",
+      "description": "Turns finished drafts into structured Q&A — a visible FAQ section plus valid FAQPage JSON-LD — for content and SEO teams who want clear, parseable answers without bolting fake questions onto every page.",
+      "homepage": "https://sigrix.io/skill/faq-schema-extractor?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+    },
+    {
+      "name": "policy-grounding",
+      "source": "./policy-grounding",
+      "description": "Answers only from the shop's own documents (its policies, FAQ and product catalog), quotes the passage each claim relies on, and says plainly when the documents do not cover the question. Use whenever a reply depends on what the shop allows or on a fact about a product.",
+      "homepage": "https://sigrix.io/skill/policy-grounding?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+    },
+    {
+      "name": "remove-ai-tells",
+      "source": "./remove-ai-tells",
+      "description": "Strip the structural and lexical patterns that mark text as AI-written, while preserving the author's meaning and any stylistic choices that are genuinely theirs. Targets the real tells — hedge stacking (\"it's worth noting that,\" \"it's important to remember\"), the \"not just X, it's Y\" construction, tricolon abuse (three parallel phrases for everything), restating-the-intro conclusions, vague intensifiers (\"truly,\" \"deeply,\" \"profoundly\"), and overused vocabulary (\"delve,\" \"tapestry,\" \"navigate t",
+      "homepage": "https://sigrix.io/skill/remove-ai-tells?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+    },
+    {
+      "name": "sigrix-listing-workshop",
+      "source": "./sigrix-listing-workshop",
+      "description": "Turn a rough idea, existing prompt, persona, or skill into a clear Sigrix listing. Use when planning, writing, refining, or validating marketplace listing content; preserve the author's intent, identify missing decisions, and avoid unsupported claims.",
+      "homepage": "https://sigrix.io/skill/sigrix-listing-workshop?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+    },
+    {
+      "name": "sigrix-mcp-setup-doctor",
+      "source": "./sigrix-mcp-setup-doctor",
+      "description": "Help Sigrix sellers configure the Sigrix MCP in VS Code, Cursor, Claude Code, or Claude Desktop, verify connectivity, and diagnose authentication and startup failures. Use when the server is missing, seller tools return 401, or setup behaves differently across clients; protect tokens and distinguish public connectivity from authenticated seller access.",
+      "homepage": "https://sigrix.io/skill/sigrix-mcp-setup-doctor?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+    },
+    {
+      "name": "spooky-one-shot",
+      "source": "./spooky-one-shot",
+      "description": "Build a complete, ready-to-run horror one-shot for a tabletop RPG game master from a one-line premise: a hook, a place with scenes, a threat with a countdown, three clues to one secret, NPCs, several endings and an optional player handout. Dial the fear (cozy, spooky, dread), the system (neutral, D&D 5e, Call of Cthulhu) and the length (2 or 4 hours). Use when someone asks for a horror, spooky, haunted-house or Halloween adventure, session or one-shot for a tabletop game. Not for prose fiction.",
+      "homepage": "https://sigrix.io/skill/spooky-one-shot?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+    },
+    {
+      "name": "support-reply",
+      "source": "./support-reply",
+      "description": "Drafts a reply to a customer email in the shop's voice: acknowledge, answer, give the next step, sign off. Also decides when a person should answer instead, and what the customer is sent while they do. Use for every reply you draft to a customer.",
+      "homepage": "https://sigrix.io/skill/support-reply?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"
+    }
+  ],
+  "description": "Free skills and solutions from the Sigrix marketplace — the free tier of the sigrix paid feed. Each is provided by its seller; homepage links lead to their full catalog."
+}
