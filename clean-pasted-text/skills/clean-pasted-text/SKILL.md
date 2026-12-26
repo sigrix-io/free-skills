@@ -1,12 +1,11 @@
 ---
 name: clean-pasted-text
-description: Fix text that was pasted from a PDF, Word doc, webpage, email, or chat
-  and arrived broken. Repairs smart quotes and curly apostrophes, removes non-breaking
-  spaces and zero-width characters, fixes mid-word line breaks and hyphenation from
-  PDF column wraps, normalizes bullets and dashes, collapses double spaces after periods,
-  strips invisible Unicode trash, and rebuilds paragraph structure when newlines were
-  lost or doubled. Use when the user says the text "looks weird," "won't format right,"
-  "has
+description: Fix text pasted from a PDF, Word doc, webpage, email or chat that arrived
+  broken. Repairs garbled characters, removes non-breaking and zero-width spaces,
+  rejoins lines and words split by PDF columns, normalizes bullets, collapses double
+  spaces and rebuilds paragraph breaks. Repairs the damage only and never rewords.
+  Use when someone says pasted text "looks weird," "won't format right" or "came from
+  a PDF," or asks to clean up, tidy or normalize it.
 allowed-tools: Read Edit Write
 ---
 

@@ -27,7 +27,7 @@ The whole feed, these skills included, is served without GitHub: `/plugin market
 
 ### clean-pasted-text
 
-` Fix text that was pasted from a PDF, Word doc, webpage, email, or chat and arrived broken. Repairs smart quotes and curly apostrophes, removes non-breaking spaces and zero-width characters, fixes mid-word line breaks and hyphenation from PDF column wraps, normalizes bullets and dashes, collapses double spaces after periods, strips invisible Unicode trash, and rebuilds paragraph structure when newlines were lost or doubled. Use when the user says the text "looks weird," "won't format right," "has `
+` Fix text pasted from a PDF, Word doc, webpage, email or chat that arrived broken. Repairs garbled characters, removes non-breaking and zero-width spaces, rejoins lines and words split by PDF columns, normalizes bullets, collapses double spaces and rebuilds paragraph breaks. Repairs the damage only and never rewords. Use when someone says pasted text "looks weird," "won't format right" or "came from a PDF," or asks to clean up, tidy or normalize it. `
 
 - **Seller:** ` fed `
 - **Install:** `/plugin install clean-pasted-text@sigrix-free`
@@ -67,7 +67,7 @@ The whole feed, these skills included, is served without GitHub: `/plugin market
 
 ### remove-ai-tells
 
-` Strip the structural and lexical patterns that mark text as AI-written, while preserving the author's meaning and any stylistic choices that are genuinely theirs. Targets the real tells — hedge stacking ("it's worth noting that," "it's important to remember"), the "not just X, it's Y" construction, tricolon abuse (three parallel phrases for everything), restating-the-intro conclusions, vague intensifiers ("truly," "deeply," "profoundly"), and overused vocabulary ("delve," "tapestry," "navigate t `
+` Strip the patterns that mark text as AI-written while keeping the author's meaning and voice. Targets the real tells: hedge stacking ("it's worth noting that"), "not just X, it's Y," lists of three for everything, conclusions that restate the intro, vague intensifiers ("truly," "deeply") and overused words ("delve," "tapestry"). Leaves em dashes and semicolons alone. Use when someone asks to humanize a text, make it sound less like ChatGPT, or fix a draft that feels generic. `
 
 - **Seller:** ` fed `
 - **Install:** `/plugin install remove-ai-tells@sigrix-free`

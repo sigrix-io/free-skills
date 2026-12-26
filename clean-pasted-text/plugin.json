@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "clean-pasted-text",
-  "version": "1.0.0+d6aeff8b5d63",
-  "description": "Fix text that was pasted from a PDF, Word doc, webpage, email, or chat and arrived broken. Repairs smart quotes and curly apostrophes, removes non-breaking spaces and zero-width characters, fixes mid-word line breaks and hyphenation from PDF column wraps, normalizes bullets and dashes, collapses double spaces after periods, strips invisible Unicode trash, and rebuilds paragraph structure when newlines were lost or doubled. Use when the user says the text \"looks weird,\" \"won't format right,\" \"has",
+  "version": "1.1.0+1199a19bf27c",
+  "description": "Fix text pasted from a PDF, Word doc, webpage, email or chat that arrived broken. Repairs garbled characters, removes non-breaking and zero-width spaces, rejoins lines and words split by PDF columns, normalizes bullets, collapses double spaces and rebuilds paragraph breaks. Repairs the damage only and never rewords. Use when someone says pasted text \"looks weird,\" \"won't format right\" or \"came from a PDF,\" or asks to clean up, tidy or normalize it.",
   "author": {
     "name": "fed",
     "url": "https://sigrix.io/u/fed?utm_source=github&utm_medium=github_repo&utm_campaign=sigrix_free_skills"

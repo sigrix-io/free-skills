@@ -1,12 +1,11 @@
 ---
 name: remove-ai-tells
-description: Strip the structural and lexical patterns that mark text as AI-written,
-  while preserving the author's meaning and any stylistic choices that are genuinely
-  theirs. Targets the real tells — hedge stacking ("it's worth noting that," "it's
-  important to remember"), the "not just X, it's Y" construction, tricolon abuse (three
-  parallel phrases for everything), restating-the-intro conclusions, vague intensifiers
-  ("truly," "deeply," "profoundly"), and overused vocabulary ("delve," "tapestry,"
-  "navigate t
+description: 'Strip the patterns that mark text as AI-written while keeping the author''s
+  meaning and voice. Targets the real tells: hedge stacking ("it''s worth noting that"),
+  "not just X, it''s Y," lists of three for everything, conclusions that restate the
+  intro, vague intensifiers ("truly," "deeply") and overused words ("delve," "tapestry").
+  Leaves em dashes and semicolons alone. Use when someone asks to humanize a text,
+  make it sound less like ChatGPT, or fix a draft that feels generic.'
 compatibility: None required. Pure local text editing.
 allowed-tools: Read Edit Write
 ---
